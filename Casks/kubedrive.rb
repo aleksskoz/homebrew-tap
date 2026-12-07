@@ -1,6 +1,6 @@
 cask "kubedrive" do
-  version "0.6.11"
-  sha256 "9194b2b4b601fe2d9aa083c4519821b22eceaa8ca69f7f05e76b13654db23489"
+  version "0.6.12"
+  sha256 "b7d4584e9700527ebbbb40fea208e7d15697b9f1dbe50224f305e5aad97fba3c"
 
   url "https://github.com/kubedrive/kubedrive/releases/download/v#{version}/KubeDrive-#{version}.dmg"
   name "KubeDrive"
