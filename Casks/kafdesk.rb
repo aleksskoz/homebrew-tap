@@ -1,6 +1,6 @@
 cask "kafdesk" do
-  version "0.6.7"
-  sha256 "fe17ae59f19537850078e14426bcdf7c9261c393a7f6e1693607701c14372c9f"
+  version "0.6.9"
+  sha256 "4fda796f0b16d2fc926616d0340ca03fd5b4fa26a12176a817172d6dc70b0d44"
 
   url "https://github.com/kafdesk/releases/releases/download/v#{version}/KafDesk-#{version}.dmg",
       verified: "github.com/kafdesk/releases/"
