@@ -1,6 +1,6 @@
 cask "otdeck" do
-  version "0.13.8"
-  sha256 "79854e81ecc3211110148775537f10ee97dc10729f84fc51a4b8f4b729e03270"
+  version "0.13.9"
+  sha256 "e1a296336ae07aaae6d34466d9a14a209861bdf2eb7be48adf60c2820caef9c1"
 
   url "https://github.com/otdeck/releases/releases/download/v#{version}/OTDeck-#{version}.dmg",
       verified: "github.com/otdeck/releases/"
