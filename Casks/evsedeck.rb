@@ -1,6 +1,6 @@
 cask "evsedeck" do
-  version "0.5.0"
-  sha256 "603425f67fe487fb24c69ba0da34acacdaf38884c3696cafd2cbcb4dd5977f7e"
+  version "0.6.0"
+  sha256 "22ea9ff95eaafdc65b006074b82e48f0849ddb6698f72ef63371c8bbf71ee0cf"
 
   url "https://evsedeck.com/EVSEDeck-#{version}-macOS.zip"
   name "EVSEDeck"
