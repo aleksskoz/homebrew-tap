@@ -1,6 +1,6 @@
 cask "splicewarden" do
-  version "0.1.3"
-  sha256 "881727250779f7938058f9e51c50e95c61205b4193e3b57a25a9e665f2d7adfe"
+  version "0.1.4"
+  sha256 "9fa097c907022b0e63a0fcd14d4dd156d884729f2495f1e5757d947b88e0e293"
 
   url "https://github.com/splicewarden/releases/releases/download/v#{version}/SpliceWarden-#{version}-macOS-universal.zip",
       verified: "github.com/splicewarden/releases/"
