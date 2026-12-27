@@ -1,6 +1,6 @@
 cask "ecudeck" do
-  version "0.1.7"
-  sha256 "99461e4c9b7fd9cb498dd9650865510d8063f95696a464c275c7cc766256d7af"
+  version "0.1.8"
+  sha256 "0bfb7539f0163d94e8b5f0393730b8bd9da87713081f7971b679b22b442f6911"
 
   url "https://github.com/ecudeck/releases/releases/download/v#{version}/ECUDeck-#{version}.dmg",
       verified: "github.com/ecudeck/releases/"
